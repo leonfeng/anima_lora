@@ -104,6 +104,11 @@ COMMANDS = {
         training.cmd_easycontrol,
         "Train image conditioning (EASYADAPTER=<i2i task>)",
     ),
+    "preprocess-auto": (
+        preprocess.cmd_preprocess_auto,
+        "Scan image_dataset/, pick optimal --target_res from resolution "
+        "distribution, then run make preprocess",
+    ),
     "i2i-stage": (
         training.cmd_i2i_stage,
         "Generate an i2i task's image pairs (TASK=<task>)",

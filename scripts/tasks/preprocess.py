@@ -720,6 +720,11 @@ def _drop_option_with_value(extra, names: set[str]) -> list[str]:
     return cleaned
 
 
+def cmd_preprocess_auto(extra):
+    """Scan source images, recommend target_res tiers, run full preprocess."""
+    run([PY, "scripts/preprocess/auto_preprocess.py", *extra])
+
+
 def _run_resize(extra, *, chained: bool = False):
     """Resize the caption master into the bucket tree — the ``anime_tools``
     resize stage as a ``ResizeRequest`` (config chain + GUI env as the base,
