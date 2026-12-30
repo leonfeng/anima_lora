@@ -106,8 +106,7 @@ COMMANDS = {
     ),
     "preprocess-auto": (
         preprocess.cmd_preprocess_auto,
-        "Scan image_dataset/, pick optimal --target_res from resolution "
-        "distribution, then run make preprocess",
+        "Pick --target_res from image_dataset/ sizes, then run preprocess",
     ),
     "i2i-stage": (
         training.cmd_i2i_stage,
